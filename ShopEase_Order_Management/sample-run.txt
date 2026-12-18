@@ -1,0 +1,17 @@
+ILLUSTRATIVE SAMPLE RUN
+
+Catalog: P1 Wireless Mouse 350.00; P2 USB-C Cable 120.00 (10% from 5); P3 Glass Vase 480.00 (+30 packaging); P4 Notebook A5 45.00 (15% from 10); P5 Desk Lamp 900.00; P6 Ceramic Mug Set 260.00 (+20 packaging).
+
+Sara Ahmed: ORD-1001
+P1 x 2 = 700.00; P2 x 5 = 540.00; P3 x 1 = 510.00; total = 1750.00.
+Card ending 4242: fee 35.00; charged 1785.00; status PAID -> SHIPPED -> DELIVERED.
+
+Omar Khaled: ORD-1002
+P4 x 12 = 459.00; P6 x 2 = 560.00; total = 1019.00. Wallet balance 800.00 declined. Cash on Delivery fee 25.00; charged 1044.00; cancel refund 1019.00 (fee not refunded).
+
+Error examples:
+Error: Please enter a valid number.
+Error: Product not found: P9
+Error: Cannot move order ORD-1001 from SHIPPED to CANCELLED.
+
+This is an illustrative transcript; run the program to capture the actual console output.
